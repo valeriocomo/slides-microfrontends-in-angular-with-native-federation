@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Questo repo è stato spostato in [valeriocomo/slides](https://github.com/valeriocomo/slides/tree/main/decks/microfrontends-in-angular-with-native-federation).**
+> Le slide sono online su https://valeriocomo.github.io/slides/microfrontends-in-angular-with-native-federation/
+
 # Microfrontends in Angular With Native Federation
 
 [Link to the slides](https://valeriocomo.github.io/slides-microfrontends-in-angular-with-native-federation/)
